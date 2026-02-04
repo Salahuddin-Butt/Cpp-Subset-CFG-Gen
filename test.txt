@@ -1,0 +1,10 @@
+int buffer_size = 512;
+int user_input = 0;
+
+if (user_input > buffer_size) {
+    user_input = 0;
+} else {
+    while (user_input < buffer_size) {
+        user_input = user_input + 1;
+    }
+}
